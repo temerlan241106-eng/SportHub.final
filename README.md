@@ -21,18 +21,17 @@ The application allows users to explore professional athletes, view athlete deta
 
 Add screenshots of the application below.
 
-| Login | Register |
-|---|---|
-| ![Login](screenshots/login.png) | ![Register](screenshots/register.png) |
+## Screenshots
 
-| Athletes | Athlete Details |
-|---|---|
-| ![Athletes](screenshots/athletes.png) | ![Athlete Details](screenshots/athlete-details.png) |
+![Screenshot 1](screenshots/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-19%20172750.png)
 
-| Favorites | Workout Timer |
-|---|---|
-| ![Favorites](screenshots/favorites.png) | ![Workout Timer](screenshots/workout-timer.png) |
+![Screenshot 2](screenshots/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-19%20172816.png)
 
+![Screenshot 3](screenshots/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-19%20172848.png)
+
+![Screenshot 4](screenshots/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-19%20172905.png)
+
+![Screenshot 5](screenshots/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-19%20172925.png)
 ## Technologies
 
 - Kotlin
